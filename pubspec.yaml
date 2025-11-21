@@ -1,0 +1,32 @@
+name: travel_app
+description: A modern travel & tourism Flutter app
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  shared_preferences: ^2.1.1
+  google_fonts: ^4.0.3
+  flutter_vector_icons: ^2.0.0
+  cupertino_icons: ^1.0.5
+  animations: ^2.1.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    
+
+
